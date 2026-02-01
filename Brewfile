@@ -1,5 +1,4 @@
 # --- CLI ---
-brew "git"
 brew "curl"
 brew "wget"
 brew "tree"
